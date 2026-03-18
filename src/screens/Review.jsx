@@ -8,7 +8,7 @@ export default function Review({ nomeAluno, cursoAluno, disciplinaAluno, descric
             <Text>Curso Aluno:{cursoAluno}</Text>
             <Text>Disciplina Aluno:{disciplinaAluno}</Text>
             <Text>Descrição Aluno:{descricaoAluno}</Text>
-
+            
 
         </>
 
